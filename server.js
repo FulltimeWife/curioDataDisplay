@@ -11,9 +11,8 @@ app.use(cors());
 app.use(express.static("."));
 app.use(express.json());
 
-const EXPORTS_DIR =
-  "D:/AntiBeltMeasure/CoreJ/Plugins/Temp/CurioDataScience/exports";
-let defaultLeagueName = "Phrecia 2.0";
+const EXPORTS_DIR = "D:/AntiBeltMeasure/CoreJ/config/CurioDataScience/exports";
+let defaultLeagueName = "Tyty Covens Fresh Start (PL89912)";
 let clients = [];
 let allJsonFiles = [];
 let parsedData = [];
@@ -357,6 +356,7 @@ app.get("/api/obs/timeline", (req, res) => {
         "Replica Farrul's Fur",
         "Replica Hyrri's Ire",
         "Replica Maloney's Mechanism",
+        "Replica Mataa's Teaching",
         "Replica Nebulis",
         "Replica Poorjoy's Asylum",
         "Replica Trypanon",
